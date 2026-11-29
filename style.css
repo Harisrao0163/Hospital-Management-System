@@ -1,0 +1,148 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f5f9;
+    color: #2b3440;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+    background: #0b6e6e;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px;
+}
+.brand { font-size: 20px; font-weight: 600; }
+.cross {
+    display: inline-block;
+    background: #fff;
+    color: #0b6e6e;
+    width: 26px; height: 26px;
+    text-align: center;
+    line-height: 26px;
+    border-radius: 6px;
+    font-weight: 700;
+    margin-right: 6px;
+}
+nav a {
+    color: #e0f2f1;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+}
+nav a:hover { color: #fff; text-decoration: underline; }
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1100px;
+    width: 100%;
+    margin: 28px auto;
+    padding: 0 20px;
+    flex: 1;
+}
+h1 { font-size: 26px; margin-bottom: 18px; }
+h2 { font-size: 18px; margin-bottom: 12px; color: #0b6e6e; }
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 22px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* ---------- Dashboard stats ---------- */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+.stat {
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px;
+    border-left: 5px solid #0b6e6e;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.stat .num { font-size: 30px; font-weight: 700; }
+.stat .label { color: #6b7785; font-size: 14px; }
+
+/* ---------- Tables ---------- */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #e6eaef; }
+th { background: #eef4f4; color: #0b6e6e; font-weight: 600; }
+tr:hover td { background: #fafcfc; }
+.empty { color: #8a95a3; text-align: center; padding: 18px; }
+
+/* ---------- Forms ---------- */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+label { display: block; font-size: 13px; color: #55606d; margin-bottom: 4px; }
+input, select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #cfd6de;
+    border-radius: 6px;
+    font-size: 14px;
+}
+input:focus, select:focus { outline: none; border-color: #0b6e6e; }
+.form-actions { margin-top: 14px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    background: #0b6e6e;
+    color: #fff;
+}
+.btn:hover { background: #095858; }
+.btn-sm { padding: 5px 10px; font-size: 13px; }
+.btn-red { background: #c94040; }
+.btn-red:hover { background: #a83333; }
+.btn-grey { background: #7b8794; }
+.btn-grey:hover { background: #636e7a; }
+.btn-green { background: #2e8b57; }
+.btn-green:hover { background: #256f46; }
+
+.actions { white-space: nowrap; }
+.actions form, .actions a { display: inline-block; margin-right: 4px; }
+.card p a { color: #0b6e6e; }
+
+/* ---------- Status badges ---------- */
+.badge { padding: 3px 9px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.badge-Pending   { background: #fff3cd; color: #8a6d00; }
+.badge-Completed { background: #d4edda; color: #1e6b34; }
+.badge-Cancelled { background: #f8d7da; color: #8b1e2a; }
+
+/* ---------- Flash messages ---------- */
+.msg { padding: 11px 14px; border-radius: 6px; margin-bottom: 18px; font-size: 14px; }
+.msg-ok  { background: #d4edda; color: #1e6b34; }
+.msg-err { background: #f8d7da; color: #8b1e2a; }
+
+footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+    color: #8a95a3;
+}
+
+@media (max-width: 800px) {
+    .stats, .form-grid { grid-template-columns: 1fr 1fr; }
+    .topbar { flex-direction: column; gap: 8px; }
+    nav a { margin: 0 8px; }
+}
